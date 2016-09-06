@@ -2,7 +2,7 @@ Nerf Wars
 
 Deliverable #2
 
-Team: Shannon Beck, Jonathon Sarasua, CJ Kremm, Aaron Adolphsen
+Team: Shannon Beck, Jonathan Sarasua, CJ Kremm, Aaron Adolphsen
 
 Executive Summary
 
