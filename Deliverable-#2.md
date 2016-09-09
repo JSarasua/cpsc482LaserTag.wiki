@@ -6,6 +6,8 @@ Team: Shannon Beck, Jonathan Sarasua, CJ Kremm, Aaron Adolphsen
 
 Executive Summary
 
+Nerf guns are a fun and harmless way to play around with a group of friends. This application would turn Nerf battles into a real game with definitive winning and losing teams.  By using conductive threading to determine when player is hit and LED strips to display health, players will be able to feel like they are in a videogame with their friends.  A central hub will track who is in the game and give teams bragging rights by declaring a winner.
+
 System Description
 
 Software
