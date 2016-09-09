@@ -29,6 +29,7 @@ Hardware Parts:
 - Nerf bullets:
 
 Demo
+
 Our demo will begin with an introduction to the devices that compose our project. We will show the audience our sensor jacket, the modified Nerf projectile that the jacket will detect, and the game controller. Then, we will proceed to demonstrate the way our system works. We will start up the controller and power on the sensor jacket, then once it has initialized, we will hit the jacket with a Nerf dart a few times to demonstrate that we can detect and process hits, while also displaying to our audience what the system does when it detects hits (e.g. hit sounds, LED status panel updating).
 
 Resources
